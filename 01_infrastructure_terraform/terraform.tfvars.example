@@ -1,0 +1,10 @@
+# Copy this file to terraform.tfvars and fill in your real values (never commit terraform.tfvars!)
+aws_region    = "us-east-2"
+bucket_suffix = "-yourinitials"
+my_ip_cidr    = "<YOUR_PUBLIC_IPV4>/32"
+db_username   = "admin"
+db_password   = "<STRONG_DB_PASSWORD>"
+
+# Phase 2: Uncomment after running `DESC INTEGRATION DEA_BATCH_SCD2_INT;` in Snowflake
+# snowflake_iam_user_arn = "arn:aws:iam::123456789012:user/xxxx-s-xxxx"
+# snowflake_external_id  = "AB12345_SFCRole=2_xxxxxxxx"

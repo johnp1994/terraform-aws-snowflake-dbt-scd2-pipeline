@@ -1,0 +1,21 @@
+# Terraform
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.bak
+terraform.tfvars
+
+# Secrets & Keys
+*.p8
+*.pem
+
+# dbt Runtime Artifacts
+**/target/
+**/dbt_packages/
+**/logs/
+dbt/logs/
+
+# OS / Office Lock Files
+~$*.docx
+.DS_Store
+Thumbs.db
