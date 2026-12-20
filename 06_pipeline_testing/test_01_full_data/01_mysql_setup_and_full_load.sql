@@ -1,5 +1,5 @@
 -- ============================================================================
--- TEST 1 (Step 16): MySQL Setup & BATCH 1 — FULL LOAD (Day 1)
+-- TEST 1: MySQL Setup & BATCH 1 — FULL LOAD (Day 1)
 -- 10 clean records, first-time load
 -- ============================================================================
 

@@ -1,5 +1,5 @@
 -- ###############################################
--- TEST 2 (Step 17): Verify Incremental & SCD2 in Snowflake
+-- TEST 2: Verify Incremental & SCD2 in Snowflake
 -- ###############################################
 
 -- Setup the Role as ACCOUNTADMIN

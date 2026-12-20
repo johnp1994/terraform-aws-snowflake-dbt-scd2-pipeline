@@ -1,5 +1,5 @@
 -- ###############################################
--- TEST 1 (Step 16): Verify Full Load in Snowflake
+-- TEST 1: Verify Full Load in Snowflake
 -- ###############################################
 
 -- Setup the Role as ACCOUNTADMIN

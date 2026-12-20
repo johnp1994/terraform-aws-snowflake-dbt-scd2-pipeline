@@ -241,7 +241,6 @@ resource "aws_iam_role_policy" "snowflake_s3_inline" {
   policy = data.aws_iam_policy_document.snowflake_s3_read.json
 }
 # ── RDS MYSQL ──────────────────────────────────────────────────────────────
-# ── RDS MYSQL ──────────────────────────────────────────────────────────────
 resource "aws_db_subnet_group" "main" {
   name       = "dea-batch-scd2-db-subnet-group"
   subnet_ids = [aws_subnet.subnet_01.id, aws_subnet.subnet_02.id]

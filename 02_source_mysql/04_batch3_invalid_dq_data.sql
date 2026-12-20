@@ -1,4 +1,4 @@
--- Stage 2.4 (Course Step 18): BATCH 3 — Invalid Data (Data Quality Quarantine Test)
+-- Stage 2.4: BATCH 3 — Invalid Data (Data Quality Quarantine Test)
 -- AWS Glue catches NEGATIVE_PRICE, NEGATIVE_QUANTITY, and NULL_SUPPLIER_NAME
 -- and routes these rows to s3://<error-bucket>/dq_errors/product/ instead of Snowflake.
 USE dea;

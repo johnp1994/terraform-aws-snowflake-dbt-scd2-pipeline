@@ -1,5 +1,5 @@
 -- ###############################################
--- TEST 3 (Step 18): Verify DQ Quarantine & 3-Version SCD2 in Snowflake
+-- TEST 3: Verify DQ Quarantine & 3-Version SCD2 in Snowflake
 -- ###############################################
 
 -- Setup the Role as ACCOUNTADMIN

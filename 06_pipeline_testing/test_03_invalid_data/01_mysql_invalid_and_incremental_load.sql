@@ -1,5 +1,5 @@
 -- ============================================================================
--- TEST 3 (Step 18): BATCH 3 — INCREMENTAL + INVALID DATA (Day 3)
+-- TEST 3: BATCH 3 — INCREMENTAL + INVALID DATA (Day 3)
 -- 2 clean updates + 2 clean inserts + 3 bad records (quarantined by Glue DQ)
 -- ============================================================================
 USE dea;

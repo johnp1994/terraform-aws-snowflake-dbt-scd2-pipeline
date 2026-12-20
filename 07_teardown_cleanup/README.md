@@ -1,4 +1,4 @@
-# Stage 07: Infrastructure Teardown & Cost Cleanup (Course Step 19)
+# Stage 07: Infrastructure Teardown & Cost Cleanup
 
 Tearing down the AWS environment cleanly stops all hourly RDS MySQL charges while keeping your complete IaC (`01_infrastructure_terraform/main.tf`), SQL, Glue scripts, and dbt models intact so you can rebuild the entire stack anytime in ~5 minutes.
 

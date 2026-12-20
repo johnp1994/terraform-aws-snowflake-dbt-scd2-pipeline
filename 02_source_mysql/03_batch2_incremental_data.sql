@@ -1,4 +1,4 @@
--- Stage 2.3 (Course Step 17): BATCH 2 — Incremental Load & SCD Type 2 Test
+-- Stage 2.3: BATCH 2 — Incremental Load & SCD Type 2 Test
 USE dea;
 
 -- Update an existing product price/stock -> triggers SCD Type 2 versioning in PRODUCT_SNAPSHOT

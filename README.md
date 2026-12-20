@@ -33,7 +33,7 @@ An enterprise-grade, **Infrastructure-as-Code (IaC)** batch data engineering pip
 | **05** | [`05_transformation_dbt/`](05_transformation_dbt/) | dbt Medallion project: `generate_schema_name` & `copy_into_snowflake` macros, `product_raw` (Bronze append), `product_transformed` (Silver merge + deduplication + tests), and `product_snapshot` (Gold SCD2 check strategy). |
 | **06** | [`06_pipeline_testing/`](06_pipeline_testing/) | End-to-end 3-batch test suite (**Test 1: Full Load**, **Test 2: Incremental + SCD2**, **Test 3: Invalid Data / DQ Quarantine**) with paired MySQL and Snowflake verification scripts. |
 | **07** | [`07_teardown_cleanup/`](07_teardown_cleanup/) | `terraform destroy` runbook plus AWS CLI audit and cleanup PowerShell scripts (`01_audit_live_aws_resources.ps1`, `02_destroy_untracked_aws_resources.ps1`). |
-| **Docs** | [`docs/`](docs/) | Architecture diagram plus step-by-step AWS Console and Terraform IaC walkthrough guides. |
+| **Docs** | [`docs/`](docs/) | Architecture diagram and Terraform IaC implementation notes. |
 
 ---
 

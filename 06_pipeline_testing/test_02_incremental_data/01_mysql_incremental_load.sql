@@ -1,5 +1,5 @@
 -- ============================================================================
--- TEST 2 (Step 17): BATCH 2 — INCREMENTAL (Day 2)
+-- TEST 2: BATCH 2 — INCREMENTAL (Day 2)
 -- 4 updates (triggering SCD Type 2 versioning) + 2 new product inserts
 -- ============================================================================
 USE dea;
